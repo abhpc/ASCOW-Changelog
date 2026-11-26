@@ -39,6 +39,16 @@ docker compose up -d
 ```
 
 # 3 更新日志(按日期倒序排列)
+## 20261126
+ - [ASCOW Free更新]限制部分在线配置功能。
+
+## 20261116
+ - [bug修复]修复SSH连接断开后的资源清理
+ - [bug修复]revert：Portal启动无法初始化集群时自动重启
+
+## 20261105
+ - [bug修复]按Slurm、LDAP身份认证和数据库顺序删除后清理家目录
+
 ## 20261027
  - [bug修复]允许禁止下载的用户在线预览文件
 
@@ -224,6 +234,17 @@ gateway:
 
 ## 20260422
 - [功能优化]新增站内信系统
+在mis.yaml中的配置
+```yml
+mail:
+    form: sender@example.com
+    host: smtp.qq.com
+    port: 465
+    secure: true
+    user: sender@example.com
+    password: uiexxxx
+    misWebUrl: 实际的访问地址
+```
 
 ## 20260419 
 - [Bug修复]删除用户以后同步封锁状态,已经删除的用户会卡死封锁同步
