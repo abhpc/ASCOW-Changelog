@@ -13,6 +13,7 @@
 | 上传预览、目录白名单、申请下载和审批 | [文件与下载审批](files.md) |
 | 收藏应用、查看作业负载、导出资源和模块用量 | [应用与资源统计](resources.md) |
 | 确认 Free 的只读项与 Pro 专属功能 | [Pro/Free 差异](editions.md) |
+| 维护 Free 文件配置、SMTP、安全策略、HTTPS、代理与应用 YAML | [配置文件与生效方式](configuration.md) |
 
 ## 角色不是逐级包含关系
 

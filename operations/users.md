@@ -11,6 +11,8 @@
 
 平台管理员、租户管理员具有相应创建权限；账户拥有者/管理员只有在部署允许 `accountAdmin.createUserIfNotExist` 时才能在相应流程创建新身份。普通成员不能创建其他用户。
 
+该开关的完整路径为 `mis.yaml addUserToAccount.accountAdmin.createUserIfNotExist`；用户名、密码规则及 LDAP 单位映射的文件示例见[用户配置](configuration.md#users)。
+
 ## 表格批量创建（仅 Pro）
 
 1. 在创建用户页下载当前模板，再打开“批量创建”并选择文件。支持 CSV、XLS、XLSX。

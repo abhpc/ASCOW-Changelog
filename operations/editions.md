@@ -27,7 +27,7 @@
 
 ## Free 运维配置方式
 
-Free 受限配置由运维人员按[部署和配置](https://pkuhpc.github.io/OpenSCOW/docs/deploy)维护已挂载的 `config/mis.yaml`、`config/auth.yaml`、`config/portal.yaml`。先备份，再校验配置并只重建受影响服务；配置值与重启要求取决于具体字段，不能把 UI 显示值直接作为完整 YAML 覆盖配置文件。
+Free 受限配置由运维维护已挂载的文件，具体字段、优先级、容器路径和重启对象见[配置文件与生效方式](configuration.md)。登录安全使用 `mis.yaml systemSettings`，SMTP 使用 `mis.yaml mail`，密码规则使用 `common.yaml passwordPattern`；不要把 UI 显示值直接作为完整 YAML 覆盖配置文件。基础配置可结合[上游配置说明](https://pkuhpc.github.io/OpenSCOW/docs/deploy)。
 
 Free 下载权限以 `portal.yaml` 为准。例如仅指定用户/账户可下载：
 

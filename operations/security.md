@@ -44,6 +44,8 @@
 
 ## 运维前置条件
 
+Free 的文件配置、字段约束和生效对象见[登录安全与 MFA 配置](configuration.md#security)及[用户名和密码规则](configuration.md#users)。当前 Free 单会话策略由 `mis.yaml systemSettings.singleSession` 设置，不能仅照搬旧日志的 `auth.yaml singleSession`。
+
 生产环境使用稳定 HTTPS，配置证书、认证服务对外地址和 Web 协议一致；参见[部署配置](https://pkuhpc.github.io/OpenSCOW/docs/deploy)。MFA 加密种子由运维在初始化时设置并长期保存：CLI `install.yaml` 的 `mis.configEncryptSeed` 生成 MIS 使用的加密配置；已有环境可能直接设置 `MIS_CONFIG_ENCRYPT_KEY`。不能在升级时随机换新，否则已有加密数据可能无法解密。
 
 认证系统需要正确连接 MIS。先备份部署配置、密钥和证书，按当前 CLI/部署方式处理；历史更新日志中的片段不是适用于所有现有环境的完整 Compose。
